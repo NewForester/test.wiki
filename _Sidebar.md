@@ -1,2 +1,2 @@
 
-[Monkey|alt=Never Mind]
+[[Monkey|alt=Never Mind]]
