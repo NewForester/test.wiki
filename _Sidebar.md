@@ -1,2 +1,1 @@
-
-[[Monkey|alt=Never Mind]]
+[[monkey.png|alt=Never Mind]]
