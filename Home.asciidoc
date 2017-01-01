@@ -2,10 +2,10 @@ Welcome to the test wiki!
 
 A new page.
 
-Where is [[Wow|Home]].
+Where is link:Home[Wow].
 
-Where is [[Again Wow|Home-Truths]].
+Where is link:Home-Truths[Again Wow].
 
-And [[Now ...|NewPage]].
+And link:NewPage[Now ...].
 
 Hello.  Good bye.
