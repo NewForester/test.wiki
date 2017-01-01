@@ -1,1 +1,2 @@
-Hello.
+
+[Monkey|alt=Never Mind]
